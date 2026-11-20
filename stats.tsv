@@ -1,0 +1,43 @@
+alloc8or/gta5-nativedb-data	274	116	not specified	none	2026-09-15	0
+altmp/ragemp-altv-bridge	26	14	MIT	JavaScript	2025-06-24	1
+AvarianKnight/pma-voice	277	238	MIT	Lua	2026-06-17	0
+Bob74/bob74_ipl	340	271	MIT	Lua	2026-10-04	0
+Carmineos/rage-toolkit	23	8	NOASSERTION	C#	2023-11-28	0
+citizenfx/cfx-server-data	419	890	not specified	Lua	2026-09-23	0
+citizenfx/fivem	4331	2828	NOASSERTION	C++	2026-11-17	0
+citizenfx/fivem-docs	151	369	not specified	HTML	2026-11-18	0
+citizenfx/natives	666	2153	not specified	Shell	2026-10-27	0
+citizenfx/txAdmin	939	724	MIT	TypeScript	2026-10-23	0
+citizenfx/txAdmin-recipes	18	26	MIT	none	2026-10-29	0
+dexyfex/CodeWalker	774	358	not specified	C#	2025-04-11	0
+DurtyFree/gta-v-data-dumps	1052	332	not specified	none	2026-06-09	0
+esx-framework/esx-legacy-documentation	3	12	MIT	Mdx	2026-11-03	0
+esx-framework/esx_core	454	805	not specified	Lua	2026-10-18	0
+gizzdev/gtautil	53	12	not specified	C#	2023-10-12	0
+Guad/NativeUI	292	108	MIT	C#	2021-05-28	1
+Justalemon/LemonUI	253	44	MIT	C#	2026-07-23	0
+overextended/fivem-lls-addon	28	39	MIT	Lua	2026-11-15	0
+overextended/fivem-ts	56	44	Unlicense	TypeScript	2026-11-04	0
+overextended/overextended.github.io	35	195	not specified	Mdx	2026-11-06	0
+overextended/ox	421	754	LGPL-3.0	Lua	2026-11-19	0
+overextended/ox_core	169	171	LGPL-3.0	TypeScript	2026-11-18	0
+overextended/ox_doorlock	182	237	GPL-3.0	TypeScript	2026-10-12	0
+overextended/ox_inventory	565	1090	GPL-3.0	Lua	2026-11-05	0
+overextended/ox_target	174	331	MIT	Lua	2026-06-09	0
+overextended/oxmysql	364	292	LGPL-3.0	TypeScript	2026-10-06	0
+project-error/npwd	374	274	NOASSERTION	TypeScript	2025-03-27	0
+qbcore-framework/qb-core	747	972	GPL-3.0	Lua	2026-08-24	0
+qbcore-framework/qb-docs	29	83	not specified	none	2026-11-01	0
+qbox-project/qbx_core	147	275	GPL-3.0	Lua	2026-10-30	0
+ragempcommunity/ragemp-types	74	47	MIT	none	2026-03-28	0
+rolux/gtadb.org	17	2	MIT	JavaScript	2026-11-19	0
+rolux/gtamaplib	15	0	NOASSERTION	Python	2026-08-17	0
+scripthookvdotnet/scripthookvdotnet	1380	625	Zlib	C#	2026-11-15	0
+Sollumz/Sollumz	681	227	GPL-3.0	Python	2026-11-10	0
+Sollumz/szio	7	12	MIT	Python	2026-11-19	0
+Sollumz/wiki	8	8	not specified	none	2026-09-25	0
+ThirteenAG/GTAIV.EFLC.FusionFix	3574	129	GPL-3.0	Assembly	2026-11-19	0
+ThirteenAG/Ultimate-ASI-Loader	2465	160	MIT	C++	2026-11-19	0
+TomGrobbe/MenuAPI	66	51	NOASSERTION	C#	2026-11-17	0
+TomGrobbe/vMenu	426	450	NOASSERTION	C#	2026-11-17	0
+VIRUXE/rage-cli	36	4	Unlicense	Rust	2026-11-07	0
